@@ -1,114 +1,80 @@
+# Hi, I'm Mar
 
+Full-stack developer focused on **C# / .NET** and **Angular**, with hands-on experience in **React** and agile delivery. I build and maintain business applications, from UI and state management to APIs and databases.
 
----
+**Certified Scrum Master (CSM)** · Bachelor's in Computer Science Engineering · Java certification (OOP and software development)
 
-# 👋 Hi, I'm Mar
-
-## 🌐 Connect with me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/perla-marina/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Ambarjs-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/Ambarjs/)
 
 ---
 
-## 🛠️ Tech Stack
+## What I'm doing now
 
-### **Frontend**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=flat&logo=bootstrap&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat&logo=redux&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
-
-### **Backend**
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
-![CQRS](https://img.shields.io/badge/CQRS-4CAF50?style=flat&logo=git&logoColor=white)
-![Entity Framework](https://img.shields.io/badge/Entity%20Framework-7C4DFF?style=flat&logo=entity-framework&logoColor=white)
-
-### **Databases**
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white)
-
-### **Other Tools**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=flat&logo=webpack&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+- Apprentice at **Developers.net**, deepening **Angular**, **.NET**, and agile delivery.
+- Practicing algorithms on [LeetCode](https://leetcode.com/Ambarjs/).
+- Studying with [Tutorials.eu](https://tutorials.eu/).
 
 ---
 
-## 🎓 Education
-🎓 **Bachelor's Degree in Computer Science Engineering**
+## Experience
 
----
-**Certified Scrum Master (CSM)** with a strong background in **Systems Engineering**. **Certified in Java** with expertise in **object-oriented programming** and **software development**.  
-🔹 Currently focusing on advancing my skills in **Angular**, **.NET development**, and **Agile project management**.  
-🔹 I’m always eager to learn and grow within the world of **software engineering** and **project leadership**.
+### C# Developer · Developers.net
+*1 year · full stack*
 
- 
-## 🚀 Learning Today From
-Aprentice in Devlopers.net
-https://tutorials.eu/
-[LeetCode Profile](https://leetcode.com/Ambarjs/)
+- Build and maintain enterprise apps with **C#**, **.NET**, **Angular**, **NgRx**, and **Entity Framework**.
+- Deliver frontend and backend features and improve state management with **NgRx**.
 
+### Junior Developer · Tiempo Development
+*Second period*
 
+- Built an online store with **React** and **Redux** (state management and UI).
 
----
+### Software Engineer · Dextra
+*Pemex project*
 
-## 💼 Work Experience
+- Reviewed, fixed, and documented a dashboard application.
 
-### **C# Developer | Developers.net (1 year)**
-- Fullstack developer working with **C#**, **.NET**, **Angular**, **NgRx**, and **Entity Framework**.
-- Developed and maintained scalable applications.
-- Collaborated on frontend and backend features for enterprise solutions.
-- Improved state management using **NgRx** to optimize performance.
+### Frontend Developer · Zourcing
 
+- Migrated an employee-profile app from **Angular 6** to mobile with **Ionic 3**.
 
-### **JR| Tiempo Development (Second Period)**
-- Implemented an **online store** using **React** and the **Redux pattern**.
-- Gained experience in **state management** and **UI development** with React.
+### Full-stack Developer · Collins
+*Pharmaceutical project*
 
+- Built an HR admin system with **PHP (Zend)** and administered web and database servers.
+- Apprentice work on **ABAP / SAP ERP**.
+- Also delivered internal service-management apps for Collins Pharmaceutical.
 
-### **Software Engineer | Dextra (Pemex Project)**
-- Reviewed, repaired, and documented a dashboard application.
+### Software Engineer · Tiempo Development
+*First period*
 
-### **Frontend Developer | Zourcing**
-- Migrated an **Angular v6** employee profile management app to a mobile version.
-- using IOnic 3
+- Built a CMS for advertising accounts with **Angular**, **WordPress**, **JavaScript**, and **CodeIgniter (PHP)** on an agile team.
 
-### **Fullstack Developer | Collins (Farmaceutical Project)**
-- Developed an **admin system** using **PHP Zend** to manage RH process.
-- Web and DB server administrator
-- aprentice of ABAP-SAP ERP
-  
-- ### **Software Engineer | Tiempo Development (First Period)**
-- Developed a content management system for advertisement accounts using **Angular**,**WorkPress CMS**,**JavaScript**, and **CodeIgniter PHP**.
-- Managed backend and frontend features within an agile team.
+### Other work
 
-
-### **Other Projects**
-- Developed an internal stock and product management system for **Jabones Lirio, Sánchez y Martínez**.
-- Created multiple internal service management applications for **Collins Pharmaceutical**.
-- Built several **landing pages** for hospitals, agritech industries, and dental clinics.
-- Developed internal systems for the **Jalisco Government**, managing employees, resources, workshops, and clinical records in nursing areas.
+- Internal stock and product system for **Jabones Lirio, Sánchez y Martínez**.
+- Landing pages for hospitals, agritech companies, and dental clinics.
+- Internal systems for the **Jalisco Government**: employees, resources, workshops, and nursing clinical records.
 
 ---
 
-## 🌟 Projects
-- **Landing page for DentalMe**
-- **Landing page for PruebaPack**
-- **Technical challenge projects**
+## Selected projects
+
+| Project | What it is |
+| --- | --- |
+| [DentalMe](https://REEMPLAZA) | Landing page for a dental clinic. |
+| [PruebaPack](https://REEMPLAZA) | Landing page. |
+| Technical challenges | Short repos that show how I approach a scoped problem. Link 1–2 of the best. |
 
 ---
 
-🚀 Passionate about building innovative solutions and continuously learning new technologies!
+## Tech stack
+
+**Daily:** C# · .NET · Entity Framework · Angular · TypeScript · NgRx · SQL Server · Git
+
+**Also used:** React · Redux · JavaScript · HTML · CSS · Bootstrap · Node.js · Express · PHP · Ionic · MySQL · MongoDB · Docker · Firebase · Figma · Vite · Webpack · Linux
 
 ---
 
+Open to roles where I can keep growing in **.NET**, **Angular**, and software delivery.
