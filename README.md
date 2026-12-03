@@ -6,6 +6,7 @@ Full-stack developer focused on **C# / .NET** and **Angular**, with hands-on exp
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/perla-marina/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Ambarjs-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/Ambarjs/)
+jemjaf DevOps y Cloud
 
 ---
 
