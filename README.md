@@ -60,13 +60,14 @@ Full-stack developer focused on **C# / .NET** and **Angular**, with hands-on exp
 
 ---
 
-## Selected projects
+## Selected work
 
-| Project | What it is |
-| --- | --- |
-| [DentalMe](https://REEMPLAZA) | Landing page for a dental clinic. |
-| [PruebaPack](https://REEMPLAZA) | Landing page. |
-| Technical challenges | Short repos that show how I approach a scoped problem. Link 1–2 of the best. |
+- **Jalisco Government** — Internal systems for employees, resources, workshops, and nursing clinical records.
+- **Jabones Lirio, Sánchez y Martínez** — Stock and product management for internal operations.
+- **Collins Pharmaceutical** — HR admin system (PHP Zend) plus internal apps for service management. Also administered the web and database servers.
+- **Tiempo Development** — Online store with React and Redux, and a CMS for advertising accounts (Angular, WordPress, CodeIgniter).
+
+Also shipped landing pages for dental clinics, hospitals, and agritech companies, including DentalMe and PruebaPack.
 
 ---
 
