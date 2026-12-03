@@ -26,7 +26,7 @@ Full-stack developer focused on **C# / .NET** and **Angular**, with hands-on exp
 - Build and maintain enterprise apps with **C#**, **.NET**, **Angular**, **NgRx**, and **Entity Framework**.
 - Deliver frontend and backend features and improve state management with **NgRx**.
 
-### Junior Developer · Tiempo Development
+### Developer · 3Pillar
 *Second period*
 
 - Built an online store with **React** and **Redux** (state management and UI).
